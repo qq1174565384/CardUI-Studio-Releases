@@ -2,13 +2,13 @@
 
 把角色、场景和运镜放进卡片，用 ComfyUI 生成画面，再把成片和故事打包分享。
 
-**[下载 Windows 体验套装 · 451 MiB](https://github.com/qq1174565384/CardUI-Studio-Releases/releases/latest/download/CardUI-Studio-Windows.zip)**　｜　[中文图解 PDF](https://github.com/qq1174565384/CardUI-Studio-Releases/releases/latest/download/CardUI-Guide.pdf)　｜　[在 B 站玩 CardUI Toy](https://www.bilibili.com/toy/cardui/index.html)
+**[下载 Windows 体验套装 · 457 MiB](https://github.com/qq1174565384/CardUI-Studio-Releases/releases/latest/download/CardUI-Studio-Windows.zip)**　｜　[中文图解 PDF](https://github.com/qq1174565384/CardUI-Studio-Releases/releases/latest/download/CardUI-Guide.pdf)　｜　[在 B 站玩 CardUI Toy](https://www.bilibili.com/toy/cardui/index.html)
 
 ## 第一次打开
 
 1. **想先看故事？** 在 B 站打开 CardUI Toy，拆开《凌晨三点便利店》，从第一话连播。也可以解压 Windows 套装，在浏览器中打开 `CardUI-Player.html` 离线观看。
-2. **想试着做一段？** 把完整套装解压到可写文件夹，双击 `CardUI-Studio.exe`，保持命令窗口开启。浏览器没有自动打开时，可以访问 [本机 Studio](http://127.0.0.1:8271/)。
-3. **想看镜头怎么拼？** 在「拆卡包」页将「示例」中的 `小深接夜班·八段提示词.cardproject` 拖到「导入工程」。双击功能卡，查看参考图、提示词和参数。另三份剧集工程附带分镜和生成结果。
+2. **想试着做一段？** 把完整套装解压到可写文件夹，双击 `CardUI-Studio.exe`。点击任务栏托盘图标可重新打开网页，右键可重启或退出。浏览器没有自动打开时，可以访问 [本机 Studio](http://127.0.0.1:8271/)。
+3. **想看镜头怎么拼？** 在「拆卡包」页将「示例」中的 `小深接夜班·八段提示词.cardproject` 拖到「导入工程」。双击生成卡，输入 @ 按缩略图选择已连接的素材。运行时卡片会动态高亮。另三份剧集工程附带分镜和生成结果。
 
 ## 运行与备份
 
