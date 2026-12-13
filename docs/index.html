@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CardUI ｜ 像玩卡牌一样，生成视频</title>
+<meta name="description" content="下载 CardUI Studio，在画布上组合角色、场景和 ComfyUI 工作流，生成图片和视频。用手机打开 B 站 CardUI Toy，拆卡包、看故事、选结局。">
+<meta property="og:title" content="CardUI · 像玩卡牌一样生成视频">
+<meta property="og:image" content="https://qq1174565384.github.io/CardUI-Studio-Releases/img/share.jpg">
+<meta property="og:description" content="在 Studio 做故事，在 B 站 Toy 拆卡包。附 Windows 体验套装、示例工程和图解。">
+<meta name="theme-color" content="#0b1024">
+<link rel="icon" href="./icon.svg"><link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="./icon.svg" width="37" height="37" alt="">CardUI</a>
+<nav><a href="#studio">Studio</a><a href="#toy">Toy</a><a href="#start">快速上手</a><a class="github" href="https://github.com/qq1174565384/CardUI-Studio-Releases">GitHub ↗</a></nav>
+</div></header>
+<main id="top">
+<section class="hero">
+<div class="wrap opening">
+<div class="lead">
+<div class="eyebrow">✦　CARDUI STUDIO</div>
+<h1>像玩卡牌一样<br><em>生成视频</em><i>✦</i></h1>
+<p>把角色、场景和运镜拖进画布，连上生成卡。<br class="wide">让 ComfyUI 出图、做动画，再把故事装进卡包。</p>
+</div>
+<div class="showcase" aria-label="凌晨三点便利店的三张故事卡">
+<div class="orbits" aria-hidden="true"></div><div class="fan">
+<button class="card" data-pos="0" aria-label="查看第 1 话，一碗饭的外包" aria-pressed="true"><img src="./img/R.webp" alt="DeepSeek"><b>EP. 01</b><span>一碗饭的外包</span></button>
+<button class="card" data-pos="-1" aria-label="查看第 2 话，谁动了付款键" aria-pressed="false"><img src="./img/G.webp" alt="Gemini"><b>EP. 02</b><span>谁动了付款键</span></button>
+<button class="card" data-pos="1" aria-label="查看第 3 话，那一行删除线" aria-pressed="false"><img src="./img/M.webp" alt="Claude"><b>EP. 03</b><span>那一行删除线</span></button>
+</div>
+<div class="ctrl"><button aria-label="上一张" data-step="-1">‹</button><a href="https://www.bilibili.com/toy/cardui/index.html">凌晨三点便利店 <span aria-live="polite" id="count">01 / 03</span></a><button aria-label="下一张" data-step="1">›</button></div>
+</div>
+<div class="actions">
+<div class="buttons">
+<a class="btn gold" href="https://github.com/qq1174565384/CardUI-Studio-Releases/releases/latest/download/CardUI-Studio-Windows.zip"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载 Studio</a>
+<a class="btn soft" href="https://www.bilibili.com/toy/cardui/index.html">B 站在线试玩 ↗</a></div>
+<small>Windows · 完整包约 451 MiB　<span>含 4 个示例工程和中文图解</span></small>
+<a class="video" href="https://www.bilibili.com/video/BV1f6C1z9ERC/"><span>▶</span> 看 52 秒实机短片　↗</a>
+</div></div></section>
+<section id="studio" class="wrap block">
+<div class="eyebrow">01　/　STUDIO</div><h2>两张立绘，怎么演一场戏？</h2>
+<div class="demo">
+<div class="steps">
+<button data-shot="wired" aria-pressed="false"><b>01</b><span><strong>放入两张角色卡</strong><span>把 DeepSeek 和 Q 版小深拖进画布，接到 Qwen 图片生成卡，让她们在便利店同框。</span></span></button><button data-shot="params" aria-pressed="false"><b>02</b><span><strong>写下镜头动作</strong><span>双击功能卡，引用角色，选好画幅和时长。试试「镜头拉远，小深端出一碗比自己还高的饭」。</span></span></button><button data-shot="workflow" aria-pressed="true"><b>03</b><span><strong>让画面动起来</strong><span>把生成的同框图接到 FastH3 视频卡，点击运行。也可以打开套装里的剧集工程，直接看分镜和结果。</span></span></button>
+</div>
+<figure><a id="enlarge" href="./img/workflow.png" target="_blank" rel="noopener"><img width="1440" height="810" id="screen" src="./img/workflow.png" alt="让画面动起来 · Studio 实机画布"></a><figcaption>CardUI Studio　·　点击截图查看原图 ↗</figcaption></figure>
+</div>
+</section>
+<section id="toy" class="wrap toy block">
+<img src="./img/share.jpg" loading="lazy" width="1200" height="900" alt="CardUI Toy 凌晨三点便利店故事卡包">
+<div><div class="eyebrow">02　/　BILIBILI TOY</div>
+<h2>拆开卡包，选你的结局</h2>
+<p>小深愿意替自己上夜班，报酬只要一碗饭。店长忘了问，碗有多大？</p>
+<p>用手机打开 CardUI Toy，连看《凌晨三点便利店》三话，再去星海剧场，用角色、场景和道具解锁十个双结局故事。无需安装 Studio。</p>
+<a class="btn soft" href="https://www.bilibili.com/toy/cardui/index.html">去 B 站拆卡包 ↗</a></div></section>
+<section class="wrap block start" id="start"><div class="eyebrow">03　/　QUICK START</div>
+<h2>第一次用 Studio</h2>
+<ol>
+<li><h3>解压后启动</h3>下载完整 ZIP，解压到可写文件夹。双击 <code>CardUI-Studio.exe</code>，保持命令窗口打开。浏览器会打开本机画布。</li>
+<li><h3>导入示例工程</h3>在「拆卡包」页，把「示例」里的「小深接夜班·八段提示词.cardproject」拖入「导入工程」，双击卡片查看内容。</li>
+<li><h3>开始生成</h3>离线浏览、组卡和查看样片无需安装模型。实际生成需另配 ComfyUI、相应节点、模型和兼容硬件。云端工作流可能计费。</li>
+</ol>
+<div class="buttons"><a class="btn gold" href="https://github.com/qq1174565384/CardUI-Studio-Releases/releases/latest/download/CardUI-Studio-Windows.zip">下载 Windows 体验套装 ↓</a><a class="btn soft" href="https://github.com/qq1174565384/CardUI-Studio-Releases/releases/latest/download/CardUI-Guide.pdf">中文图解 PDF ↗</a><a href="https://github.com/qq1174565384/CardUI-Studio-Releases/releases">版本与校验值 ↗</a></div>
+<details><summary>下载、备份与离线播放</summary><p>如果直链无法打开，请到 <a href="https://github.com/qq1174565384/CardUI-Studio-Releases/releases/latest">GitHub Releases</a> 的 Assets 里选择 CardUI-Studio-Windows.zip。用 Edge 或 Chrome 打开包内的 CardUI-Player.html 即可离线观看。更新前请退出 Studio，备份程序旁的 CardUI-Data 文件夹。只运行可信的工作流。</p></details>
+<details><summary>示例素材与署名</summary><p>《凌晨三点便利店》为非官方 AI 同人短篇，供非商业体验。角色形象参考 <a href="https://space.bilibili.com/291892724">ZipZipPipe</a> 与 <a href="https://space.bilibili.com/4168597">上善无形</a>（DeepSeek 鲸鱼娘原型《溟月》）。DeepSeek 相关改编按 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> 共享。其他素材遵循各自作者的使用条件，见<a href="https://github.com/qq1174565384/CardUI-Studio-Releases#素材来源">素材说明</a>和套装内的参考资料。</p></details>
+</section>
+</main><footer class="wrap"><a href="https://space.bilibili.com/147981408">白萝猫bailocat ↗</a><a href="#top">回到顶部 ↑</a></footer>
+<script>
+const cards=[...document.querySelectorAll('.card')];let active=0;
+function show(i){
+ active=(i+3)%3;
+ cards.forEach((c,j)=>{c.dataset.pos=[0,-1,1][(j-active+3)%3];c.setAttribute('aria-pressed',String(active===j))})
+ document.getElementById('count').textContent='0'+(active+1)+' / 03'
+}
+cards.forEach((c,i)=>c.onclick=()=>show(i===active?i+1:i));
+document.querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>show(active+Number(b.dataset.step)));
+const steps=document.querySelectorAll('[data-shot]'),screenImg=document.querySelector('#screen');
+steps.forEach(b=>b.onclick=()=>{
+ steps.forEach(s=>s.setAttribute('aria-pressed',String(s===b)));
+ screenImg.alt=b.querySelector('strong').textContent+' · Studio 实机画布';
+ document.querySelector('#enlarge').href=screenImg.src='./img/'+b.dataset.shot+'.png'
+});
+</script>
+</body></html>
